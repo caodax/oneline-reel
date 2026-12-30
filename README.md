@@ -90,7 +90,7 @@ Works with metro-ui-skill: pair this skill's flat blue-white preset (style 1) wi
 
 MP4 取舍：为了保证零依赖，MP4 是可选产物，只复用本机现成的 ffmpeg；没有 ffmpeg 时 HTML 和封面图照常可用，不为了视频破坏零依赖约束。
 
-## Publishing metadata (not yet published)
+## Publishing metadata
 
 - Repo name: `oneline-reel`
 - Description: `An agent skill that turns a single sentence into a deterministic self-contained animation clip, with a poster frame and optional MP4.`
