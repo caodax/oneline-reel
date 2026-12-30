@@ -96,3 +96,4 @@ MP4 取舍：为了保证零依赖，MP4 是可选产物，只复用本机现成
 - Description: `An agent skill that turns a single sentence into a deterministic self-contained animation clip, with a poster frame and optional MP4.`
 - Topics: `agent-skills, motion-design, single-file-html, deterministic, changelog, no-dependencies`
 - Visibility: `public`
+- Repository: https://github.com/caodax/oneline-reel
