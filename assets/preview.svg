@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect x="0" y="0" width="960" height="540" fill="#F4F1EA"/>
+<g opacity="1.0000">
+  <rect x="64" y="64" width="10" height="412" fill="#141414"/>
+  <text x="96" y="104" fill="#8A857C" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="17" letter-spacing="3">ONELINE REEL</text>
+  <text x="896" y="104" text-anchor="end" fill="#8A857C" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="19">01 / 05</text>
+  <rect x="96" y="150" width="768" height="230" fill="#E7E2D7"/>
+    <text x="128" y="196" fill="#141414" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="58" font-weight="700">Small steps, repeated</text>
+    <text x="128" y="262" fill="#141414" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="58" font-weight="700">daily, quietly change</text>
+    <text x="128" y="328" fill="#141414" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="58" font-weight="700">everything.</text>
+  <line x1="96" y1="412" x2="864" y2="412" stroke="#141414" stroke-width="2"/>
+  <rect x="96" y="440" width="140" height="10" fill="#141414"/>
+  <rect x="252" y="440" width="140" height="10" fill="#8A857C"/>
+  <rect x="408" y="440" width="140" height="10" fill="#8A857C"/>
+  <rect x="564" y="440" width="140" height="10" fill="#8A857C"/>
+  <rect x="720" y="440" width="140" height="10" fill="#8A857C"/>
+  <text x="96" y="486" fill="#8A857C" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="17">10s / 5 screens</text>
+</g>
+</svg>
