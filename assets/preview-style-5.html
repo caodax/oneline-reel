@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oneline Reel</title>
+<style>
+html, body { margin: 0; padding: 0; background: #111111; height: 100%; display: grid; place-items: center; }
+svg { width: min(100vw, 960px); height: auto; display: block; }
+@keyframes screen-1 {
+  0%, 19.999 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  20%, 100% { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+}
+@keyframes screen-2 {
+  0%, 20 { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); animation-timing-function: steps(1, end); }
+  21.3333 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  39.999 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  40%, 100% { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+}
+@keyframes screen-3 {
+  0%, 40 { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); animation-timing-function: steps(1, end); }
+  41.3333 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  59.999 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  60%, 100% { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+}
+@keyframes screen-4 {
+  0%, 60 { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); animation-timing-function: steps(1, end); }
+  61.3333 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  79.999 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  80%, 100% { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+}
+@keyframes screen-5 {
+  0%, 80 { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); animation-timing-function: steps(1, end); }
+  81.3333 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  99.999 { opacity: 1; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+  100%, 100% { opacity: 0; transform: translateY(0px); clip-path: inset(0 0% 0 0); }
+}
+.screen-1 { animation: screen-1 10s linear infinite; }
+.screen-2 { animation: screen-2 10s linear infinite; }
+.screen-3 { animation: screen-3 10s linear infinite; }
+.screen-4 { animation: screen-4 10s linear infinite; }
+.screen-5 { animation: screen-5 10s linear infinite; }
+/* transition_frames: 1.3333% per screen */</style>
+</head>
+<body>
+<svg viewBox="0 0 960 540" role="img" aria-label="Oneline Reel">
+  <g class="screen screen-1">
+  <rect x="0" y="0" width="960" height="540" fill="#111111"/>
+  <rect x="64" y="64" width="10" height="412" fill="#FF3B30"/>
+  <text x="96" y="104" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20" letter-spacing="3">ONELINE REEL</text>
+  <text x="896" y="104" text-anchor="end" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="22">01 / 05</text>
+  <rect x="96" y="150" width="768" height="230" fill="#222222"/>
+    <text x="128" y="236" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="700">Small steps, repeated daily, quietly</text>
+    <text x="128" y="275" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="700">change everything.</text>
+  <line x1="96" y1="412" x2="864" y2="412" stroke="#FF3B30" stroke-width="2"/>
+  <rect x="96" y="440" width="140" height="10" fill="#FF3B30"/>
+  <rect x="252" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="408" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="564" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="720" y="440" width="140" height="10" fill="#FFE600"/>
+  <text x="96" y="486" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20">10s / 5 screens</text>
+  </g>
+  <g class="screen screen-2">
+  <rect x="0" y="0" width="960" height="540" fill="#111111"/>
+  <rect x="64" y="64" width="10" height="412" fill="#FF3B30"/>
+  <text x="96" y="104" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20" letter-spacing="3">ONELINE REEL</text>
+  <text x="896" y="104" text-anchor="end" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="22">02 / 05</text>
+  <rect x="96" y="150" width="768" height="230" fill="#222222"/>
+    <text x="128" y="258" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="72" font-weight="700">Small steps,</text>
+    <text x="128" y="322" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="400">Small steps, repeated daily, quietly</text>
+    <text x="128" y="359" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="400">change everything.</text>
+  <line x1="96" y1="412" x2="864" y2="412" stroke="#FF3B30" stroke-width="2"/>
+  <rect x="96" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="252" y="440" width="140" height="10" fill="#FF3B30"/>
+  <rect x="408" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="564" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="720" y="440" width="140" height="10" fill="#FFE600"/>
+  <text x="96" y="486" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20">10s / 5 screens</text>
+  </g>
+  <g class="screen screen-3">
+  <rect x="0" y="0" width="960" height="540" fill="#111111"/>
+  <rect x="64" y="64" width="10" height="412" fill="#FF3B30"/>
+  <text x="96" y="104" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20" letter-spacing="3">ONELINE REEL</text>
+  <text x="896" y="104" text-anchor="end" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="22">03 / 05</text>
+  <rect x="96" y="150" width="768" height="230" fill="#222222"/>
+    <text x="128" y="258" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="72" font-weight="700">repeated daily,</text>
+    <text x="128" y="322" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="400">Small steps, repeated daily, quietly</text>
+    <text x="128" y="359" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="400">change everything.</text>
+  <line x1="96" y1="412" x2="864" y2="412" stroke="#FF3B30" stroke-width="2"/>
+  <rect x="96" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="252" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="408" y="440" width="140" height="10" fill="#FF3B30"/>
+  <rect x="564" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="720" y="440" width="140" height="10" fill="#FFE600"/>
+  <text x="96" y="486" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20">10s / 5 screens</text>
+  </g>
+  <g class="screen screen-4">
+  <rect x="0" y="0" width="960" height="540" fill="#111111"/>
+  <rect x="64" y="64" width="10" height="412" fill="#FF3B30"/>
+  <text x="96" y="104" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20" letter-spacing="3">ONELINE REEL</text>
+  <text x="896" y="104" text-anchor="end" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="22">04 / 05</text>
+  <rect x="96" y="150" width="768" height="230" fill="#222222"/>
+    <text x="128" y="258" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="72" font-weight="700">quietly change</text>
+    <text x="128" y="322" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="400">Small steps, repeated daily, quietly</text>
+    <text x="128" y="359" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="400">change everything.</text>
+  <line x1="96" y1="412" x2="864" y2="412" stroke="#FF3B30" stroke-width="2"/>
+  <rect x="96" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="252" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="408" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="564" y="440" width="140" height="10" fill="#FF3B30"/>
+  <rect x="720" y="440" width="140" height="10" fill="#FFE600"/>
+  <text x="96" y="486" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20">10s / 5 screens</text>
+  </g>
+  <g class="screen screen-5">
+  <rect x="0" y="0" width="960" height="540" fill="#111111"/>
+  <rect x="64" y="64" width="10" height="412" fill="#FF3B30"/>
+  <text x="96" y="104" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20" letter-spacing="3">ONELINE REEL</text>
+  <text x="896" y="104" text-anchor="end" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="22">05 / 05</text>
+  <rect x="96" y="150" width="768" height="230" fill="#222222"/>
+    <text x="128" y="258" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="72" font-weight="700">everything.</text>
+    <text x="128" y="322" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="400">Small steps, repeated daily, quietly</text>
+    <text x="128" y="359" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="30" font-weight="400">change everything.</text>
+  <line x1="96" y1="412" x2="864" y2="412" stroke="#FF3B30" stroke-width="2"/>
+  <rect x="96" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="252" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="408" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="564" y="440" width="140" height="10" fill="#FFE600"/>
+  <rect x="720" y="440" width="140" height="10" fill="#FF3B30"/>
+  <text x="96" y="486" fill="#FFE600" font-family="Impact, &quot;Arial Black&quot;, Arial, sans-serif" font-size="20">10s / 5 screens</text>
+  </g>
+</svg>
+</body>
+</html>
