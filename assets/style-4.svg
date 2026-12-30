@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect x="0" y="0" width="960" height="540" fill="#06110A"/>
+  <rect x="64" y="64" width="10" height="412" fill="#A6FFB8"/>
+  <text x="96" y="104" fill="#1B8A3D" font-family="Consolas, &quot;Courier New&quot;, monospace" font-size="16" letter-spacing="3">ONELINE REEL</text>
+  <text x="896" y="104" text-anchor="end" fill="#1B8A3D" font-family="Consolas, &quot;Courier New&quot;, monospace" font-size="18">01 / 05</text>
+  <rect x="96" y="150" width="768" height="230" fill="#0B2113"/>
+  <text x="128" y="258" fill="#33FF66" font-family="Consolas, &quot;Courier New&quot;, monospace" font-size="50" font-weight="700">Small steps,</text>
+  <text x="128" y="322" fill="#33FF66" font-family="Consolas, &quot;Courier New&quot;, monospace" font-size="24">repeated daily, quietly change everything.</text>
+  <line x1="96" y1="412" x2="864" y2="412" stroke="#1B8A3D" stroke-width="2"/>
+  <rect x="96" y="440" width="140" height="10" fill="#A6FFB8"/>
+  <rect x="252" y="440" width="140" height="10" fill="#1B8A3D"/>
+  <rect x="408" y="440" width="140" height="10" fill="#1B8A3D"/>
+  <rect x="564" y="440" width="140" height="10" fill="#1B8A3D"/>
+  <rect x="720" y="440" width="140" height="10" fill="#1B8A3D"/>
+  <text x="96" y="486" fill="#1B8A3D" font-family="Consolas, &quot;Courier New&quot;, monospace" font-size="16">10s / 5 screens</text>
+</svg>
